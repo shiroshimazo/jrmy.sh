@@ -1,3 +1,27 @@
+@font-face {
+  font-family: "SF Pro Display";
+  src: url("/fonts/sf-pro-display-regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SF Pro Display";
+  src: url("/fonts/sf-pro-display-medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SF Pro Display";
+  src: url("/fonts/sf-pro-display-bold.woff") format("woff");
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* xAI design tokens — stark monochrome, futuristic minimalism. */
 :root,
 [data-theme="dark"] {
@@ -51,13 +75,13 @@
 
 :root {
   /* typography */
-  --f-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-sans: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
   --f-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
-  /* Headings — Satoshi (Fontshare), variable weight. Inter stays as the
-     fallback so the first paint before the webfont lands keeps the same
-     geometric-grotesque voice. */
-  --f-display: "Satoshi", "Inter", system-ui, -apple-system, "Segoe UI", Roboto,
-    sans-serif;
+  /* Headings share the SF Pro face so display and body stay one voice; the
+     system fallbacks cover the first paint before the webfont lands. */
+  --f-display: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
 
   --t-display: clamp(3.25rem, 10vw, 6.25rem);
   --t-h1: clamp(1.75rem, 4vw, 2.4rem);

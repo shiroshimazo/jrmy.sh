@@ -61,9 +61,8 @@
   /* Zero the UA heading margins — h6's default 2.33em block margin is what
      pushed the name away from the portrait and the role line. */
   margin: 0;
-  /* Heading face — Satoshi. A serif name fought the body copy underneath it;
-     the geometric sans keeps the hero reading as one voice and puts the
-     contrast on the bio instead. */
+  /* Heading face — SF Pro Display, shared with the body copy underneath it so
+     the hero reads as one voice and the contrast lands on the bio instead. */
   font-family: var(--f-display);
   font-weight: 500;
   /* h6 scale: small, understated. The role line is the prominent heading. */
